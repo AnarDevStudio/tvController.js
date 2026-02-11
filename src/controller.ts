@@ -15,7 +15,7 @@ export class TvControllerInstance {
 
     window.addEventListener("keydown", this.handleKeyDown.bind(this));
 
-    // logical start: focus the first available element
+
     const elements = getFocusableElements();
     if (elements.length > 0) {
       this.focusManager.focus(elements[0]!);
@@ -27,7 +27,6 @@ export class TvControllerInstance {
   private handleKeyDown(event: KeyboardEvent): void {
     const currentFocused = this.focusManager.getCurrentFocus();
 
-    // If nothing is focused, try to focus the first element
     if (!currentFocused) {
       const elements = getFocusableElements();
       if (elements.length > 0) {

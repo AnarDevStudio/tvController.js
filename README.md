@@ -2,22 +2,21 @@
 
 A lightweight focus management library for Smart TV apps. Navigate with remote controls using simple HTML attributes.
 <br>
+In projects where you want TV support, instead of writing long HTML and JavaScript code, you can provide TV hardware support to your project in a simple way using only HTML attributes.
+<br>
 [![npm version](https://img.shields.io/npm/v/tvcontroller-javascript)](https://www.npmjs.com/package/tvcontroller-javascript)
 [![npm downloads](https://img.shields.io/npm/dw/tvcontroller-javascript)](https://www.npmjs.com/package/tvcontroller-javascript)
 [![license](https://img.shields.io/npm/l/tvcontroller-javascript)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/AnarDevStudio/tvcontroller-javascript)](
-https://github.com/AnarDevStudio/tvcontroller-javascript
-)
 
 
 
-## 📦 Installation
+##  Installation
 
 ```bash
 npm install tvcontroller-javascript
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```javascript
 import { tvController } from "tvcontroller-javascript";
@@ -39,7 +38,7 @@ tvController().init();
 </button>
 ```
 
-## 📖 Attributes
+## Attributes
 
 | Attribute | Description |
 |-----------|-------------|
@@ -48,7 +47,7 @@ tvController().init();
 | `tv-focused="..."` | Runs when focused |
 | `tv-back="..."` | Runs on Back press |
 
-## 💡 Examples
+##  Examples
 
 ### Movie Grid
 
@@ -66,7 +65,7 @@ tvController().init();
 <div tv-focus="true" tv-enter="navigateToSettings()">Settings</div>
 ```
 
-### Player Controls
+### Player Controls (example bu arada)
 
 ```html
 <button tv-focus="true" tv-enter="togglePlay()">⏯ Play/Pause</button>
@@ -74,7 +73,7 @@ tvController().init();
 <button tv-focus="true" tv-enter="forward()">⏩ +10s</button>
 ```
 
-## 🎨 Style Examples
+##  Style Examples
 
 ```css
 /* Glow effect */
@@ -88,17 +87,17 @@ tvController().init();
 }
 ```
 
-## ⌨️ Controls
+##  Controls
 
 - **Arrow Keys**: Navigate
 - **Enter/OK**: Select
 - **Back**: Go back
 
-## 📱 Compatible With
+##  Compatible With
 
 Samsung Tizen, LG webOS, Android TV, Fire TV, and more.
 
-## 📄 License
+##  License
 
 MIT
 

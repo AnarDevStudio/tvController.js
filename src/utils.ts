@@ -1,5 +1,7 @@
 export function getFocusableElements(): HTMLElement[] {
-  return Array.from(document.querySelectorAll('[tv-focus="true"]')) as HTMLElement[];
+  const elements = Array.from(document.querySelectorAll('[tv-focus="true"]')) as HTMLElement[];
+  elements.forEach(el => el.setAttribute('tabindex', '0'));
+  return elements;
 }
 
 export function isFocusable(element: Element | null): boolean {
@@ -35,7 +37,7 @@ export function getNearestElement(
 
     switch (direction) {
       case "up":
-        isMatch = rect.bottom <= currentRect.top + 5; // allow small overlap
+        isMatch = rect.bottom <= currentRect.top + 5; 
         break;
       case "down":
         isMatch = rect.top >= currentRect.bottom - 5;
@@ -49,9 +51,6 @@ export function getNearestElement(
     }
 
     if (isMatch) {
-      // Euclidean distance with weighting to prefer alignment
-      // If moving horizontally (left/right), weight vertical distance more
-      // If moving vertically (up/down), weight horizontal distance more
       let distance;
       if (direction === "left" || direction === "right") {
         distance = Math.pow(dx, 2) + Math.pow(dy * 2, 2);

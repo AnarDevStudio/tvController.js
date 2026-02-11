@@ -1,7 +1,7 @@
 import { executeAttribute } from "./events.js";
 
 export class FocusManager {
-  private currentFocusedElement: HTMLElement | null = null;
+  private currentFocusedElement: HTMLElement | null = null; //secilen element ele alir hahahahahhahah hhihi
 
   public focus(element: HTMLElement): void {
     if (this.currentFocusedElement === element) {
@@ -22,7 +22,7 @@ export class FocusManager {
   public blur(element: HTMLElement): void {
     element.classList.remove("tv-focused");
     if (document.activeElement === element) {
-      element.blur();
+      element.blur(); //burani ai yazib tam olarax ne oldugu bilmirem veya islevini
     }
   }
 
